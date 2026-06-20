@@ -6,8 +6,6 @@
 
 Bring agents into real workflows with **policy, checkpoints, confirmations, and receipts** before risky actions create real side effects.
 
-**智能体受控执行层：策略先定义，状态先检查点，高风险动作先确认，最后留下动作凭证。**
-
 [![ForkCell](https://img.shields.io/badge/ForkCell-0.1.0a2-blue)](https://github.com/beforewire/forkcell)
 [![PyPI](https://img.shields.io/pypi/v/forkcell?label=PyPI%20forkcell)](https://pypi.org/project/forkcell/)
 [![BeforePaste](https://img.shields.io/badge/BeforePaste-local--first-green)](https://github.com/beforewire/beforepaste)
